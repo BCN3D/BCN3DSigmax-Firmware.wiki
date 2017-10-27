@@ -43,7 +43,7 @@ You have the repository cloned and updated. Take notice of the branch name. You 
 Each development branch will have a dedicated page where all the bugs will be listed and documented. Be aware of the RC versions to test.
 The actual development branches are:
 
-* Developer branch [1.2.8RC](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/v01-1.2.8RC) and [details of changes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.8RC)
+* Developer branch [1.2.8RC](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/v02-1.2.8RC) and [details of changes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.8RC)
 
 Official Releases:
 

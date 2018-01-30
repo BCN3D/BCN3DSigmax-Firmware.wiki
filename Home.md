@@ -9,11 +9,11 @@ Here you'll find anything related to the firmware development for the BCN3D Sigm
 
 ## Development Process 
 
-The `master` branch is the stable  and it's currently version `1.2.7`. From the master is where the official releases are made. Once a release is done, the users, get to upgrade the version and give feedback to us. From all the feedback comming from a **lot** of places, we decide what bugs and what enhancements to tackle. 
+The `master` branch is the stable  and it's currently version `1.2.9`. From the master is where the official releases are made. Once a release is done, the users, get to upgrade the version and give feedback to us. From all the feedback comming from a **lot** of places, we decide what bugs and what enhancements to tackle. 
 
 With a list of improvements we make a branch from the version ended with `_X` where X is a letter.
 
-So for example, the development branch `1.2.8RC` include a series of improvements not fully tested based on the `1.2.7` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
+So for example, the development branch `1.2.10RC` include a series of improvements not fully tested based on the `1.2.9` version. Then we launch a RC (Release Candidate) that everyone can test, refer to testing section. Hope all of this make sense.
 
 This is a classic code development process and we want more, so we really want you to participate from the very beginning :+1: .
 
@@ -41,10 +41,9 @@ You have the repository cloned and updated. Take notice of the branch name. You 
 
 ##Branches
 Each development branch will have a dedicated page where all the bugs will be listed and documented. Be aware of the RC versions to test.
-The actual development branches are:
-
-* Developer branch [1.2.9RC](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/v02-1.2.9RC) and [details of changes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.9RC)
 
 Official Releases:
 
-*  Release [1.2.8](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/master) and [details of changes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.8)
+*  Release [1.2.9](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/02-1.2.9) and [details of changes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.9)
+
+*  Release [1.2.8](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/02-1.2.8) and [details of changes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.8)

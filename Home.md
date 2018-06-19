@@ -34,7 +34,7 @@ If you want to be the first to test the new firmware features, please follow the
 ```git
 git clone https://github.com/BCN3D/BCN3DSigmax-Firmware
 cd ./BCN3DSigmax-Firmware
-git checkout v01-X.X.XRC
+git checkout v02-X.X.XRC
 git pull 
 ``` 
 You have the repository cloned and updated. Take notice of the branch name. You can find the version name under the section **branches**. Find the `.hex` file under the `Compiled Firmware` folder and upload it via Cura-BCN3D.

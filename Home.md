@@ -42,8 +42,6 @@ You have the repository cloned and updated. Take notice of the branch name. You 
 ##Branches
 Each development branch will have a dedicated page where all the bugs will be listed and documented. Be aware of the RC versions to test.
 
-Official Releases:
+Latest official release:
 
-*  Release [1.2.9](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/02-1.2.9) and [details of changes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.9)
-
-*  Release [1.2.8](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/02-1.2.8) and [details of changes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.8)
+*  Release [1.2.9](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/02-1.2.9) and [notes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/1.2.9)

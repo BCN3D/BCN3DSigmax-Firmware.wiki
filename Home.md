@@ -44,4 +44,4 @@ Each development branch will have a dedicated page where all the bugs will be li
 
 Latest official release:
 
-*  Release [2.0.4](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/02-2.0.4) and [notes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/2.0.4)
+*  Release [2.0.4](https://github.com/BCN3D/BCN3DSigmax-Firmware/tree/v02-2.0.4) and [notes](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/2.0.4)

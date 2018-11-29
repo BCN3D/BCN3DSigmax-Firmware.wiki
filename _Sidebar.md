@@ -1,9 +1,10 @@
 * [Home](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki)
 
 * FW versions:
-   * [Home](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki)
-   * [Home](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki)
-   * [Home](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki)
+  * [2.0.2](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/2.0.2)
+  * [2.0.3](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/2.0.3)
+  * [2.0.4](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/2.0.4)
+  * [2.0.5](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/2.0.5)
 
 * [Tips](https://github.com/BCN3D/BCN3DSigmax-Firmware/wiki/Tips)
 
